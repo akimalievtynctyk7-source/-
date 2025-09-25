@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="./style.css">
+  <title>Contact Us</title>
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimg.freepik.com%2Fpremium-vector%2Fbook-letter-b-logo-design-inspiration_161396-155.jpg%3Fw%3D740&f=1&nofb=1&ipt=9f3d2b4e04b6e53d95fc571f3780cc6c840f6863392c3a2c16e76a64ec02a903" alt="Contact illustration">
+    </div>
+    <div class="right">
+      <h1><span>Contact</span> Us</h1>
+      <form action="https://api.web3forms.com/submit" method="POST">
+
+                <input type="hidden" name="access_key" value="b779b412-24a3-4951-a014-7b33b6e0a88a">
+
+
+                <span>Ф.И.О</span>
+                <input type="text" name="name" id="" class="box" required
+                placeholder="Напишите свое имя" autocomplete="off"> 
+                
+                <span>Gmail</span>
+                <input type="email" name="email" id="" class="box" required
+                placeholder="Напишите свой гмайл " autocomplete="off">
+
+                <span>Пароль</span>
+                <input type="email" name="email" id="" class="box" required
+                placeholder="Напишите свой пароль" autocomplete="off">
+
+                 <span>Номер телефона</span>
+                <input type="email" name="email" id="" class="box" required
+                placeholder="Укажите номер телефона" autocomplete="off">
+
+                  <span>ОМС №</span>
+                <input type="email" name="email" id="" class="box" required
+                placeholder="№" autocomplete="off">
+
+
+        <label for="courses">Область</label>
+        <select id="courses">
+            <option value=""></option>
+          <option>Чуй</option>
+          <option>Нарын</option>
+          <option>Ысык-куль</option>
+          <option>Баткен</option>
+          <option>Ош</option>
+          <option>Жалал-Абад</option>
+          <option>Талас</option>
+        </select>
+
+        <div class="gender">
+          <label>Выбирите пол</label>
+          <input type="radio" id="male" name="gender" value="male">
+          <label for="male">Кыз</label>
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">Эркек</label>
+        </div>
+
+        <button class="send-btn" type="submit">Отправить</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
